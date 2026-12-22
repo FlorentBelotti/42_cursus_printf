@@ -68,7 +68,7 @@ The `printf` project involves recreating the `libc`'s `printf()` function. This 
 ### Code Overview![---------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 <section id="code-overview">
 
-<p>The project is organized into three source files and one header:</p>
+<p>The project is organized into three source files in <code>Src/</code> and one header in <code>Includes/</code>:</p>
 <ul>
     <li><code>ft_printf.c</code>: Contains <code>ft_printf()</code>, which walks through the format string, writes plain characters one by one and, when a <code>%</code> is followed by a known specifier, hands the next argument to the right printing function. It also contains <code>is_conversion()</code>, which checks the specifier against <code>cspdiuxX%</code>, and <code>print_conversion()</code>, which reads the argument with <code>va_arg</code> in the matching type. Every printing function returns the number of characters it wrote, and <code>ft_printf()</code> returns their sum.</li>
     <li><code>print_conversion.c</code>: Contains the number printing functions:
